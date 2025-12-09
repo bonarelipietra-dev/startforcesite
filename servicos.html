@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Start Force</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg fixed-top navbar-dark px-3">
+    <div class="container-fluid">
+
+        <a class="navbar-brand d-flex align-items-center fw-bold text-white" href="index.html">
+            <img src="logostartforce.jpeg" 
+                 alt="Logo Start Force"
+                 class="me-2"
+                 style="width: 42px; height: 42px; object-fit: cover;">
+            Start Force
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div id="menu" class="collapse navbar-collapse">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="index.html">Início</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="quemsomos.html">Quem Somos</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="servicos.html">Serviços</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="cursos.html">Cursos</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle text-white" href="#" data-bs-toggle="dropdown">
+                        Contatos
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="faleconosco.html">Fale Conosco</a></li>
+                        <li><a class="dropdown-item" href="trabalheconosco.html">Trabalhe Conosco</a></li>
+                        <li><a class="dropdown-item" href="reclameaqui.html">Reclame Aqui</a></li>
+                    </ul>
+
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+<section class="servicos-section">
+    <div class="container py-5">
+
+        <h2 class="text-center servicos-titulo mb-4">Nossos Serviços</h2>
+        <p class="text-center servicos-sub mb-5">Tecnologia completa para impulsionar sua empresa</p>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card servico-card">
+                    <img src="desenvolvimentodesites.jpeg" class="card-img-top" alt="Desenvolvimento de Sites">
+                    <div class="card-body">
+                        <h5 class="card-title">Desenvolvimento de Sites e Sistemas</h5>
+                        <p class="card-text">
+                            Criamos sites profissionais, lojas virtuais, sistemas internos e páginas de alta performance.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card servico-card">
+                    <img src="suportetecnico.jpeg" class="card-img-top" alt="Suporte Técnico">
+                    <div class="card-body">
+                        <h5 class="card-title">Suporte Técnico e Help Desk</h5>
+                        <p class="card-text">
+                            Suporte completo para computadores, redes e manutenção preventiva.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card servico-card">
+                    <img src="segurancadainfo.jpeg" class="card-img-top" alt="Segurança da Informação">
+                    <div class="card-body">
+                        <h5 class="card-title">Segurança da Informação</h5>
+                        <p class="card-text">
+                            Proteção contra ataques, backups automáticos e recuperação de dados.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card servico-card">
+                    <img src="gestaoredes.jpeg" class="card-img-top" alt="Gestão de Redes">
+                    <div class="card-body">
+                        <h5 class="card-title">Gestão de Redes e Infraestrutura</h5>
+                        <p class="card-text">
+                            Redes, servidores, Wi-Fi empresarial e infraestrutura completa.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card servico-card">
+                    <img src="consultoria.jpeg" class="card-img-top" alt="Consultoria em TI">
+                    <div class="card-body">
+                        <h5 class="card-title">Consultoria em TI</h5>
+                        <p class="card-text">
+                            Indicamos as tecnologias certas para reduzir custos e melhorar processos.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card servico-card">
+                    <img src="serviconuvem.jpeg" class="card-img-top" alt="Serviços de Nuvem">
+                    <div class="card-body">
+                        <h5 class="card-title">Serviços de Nuvem (Cloud)</h5>
+                        <p class="card-text">
+                            Google Cloud, Azure, AWS, e-mail corporativo e armazenamento em nuvem.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<section id="agendar" class="agendar-section">
+    <div class="container d-flex justify-content-center">
+        <div class="agendar-box">
+
+            <div class="agendar-left">
+                <h2>Agende um horário</h2>
+                <p>Escolha o melhor dia e horário para falar com nossa equipe.</p>
+
+                <button class="btn-agendar" data-bs-toggle="modal" data-bs-target="#modalAgendar">
+                    Agendar
+                </button>
+            </div>
+
+            <div class="agendar-right">
+                <img src="clock.jpg" alt="Agenda">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<div class="modal fade" id="modalAgendar" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content agendar-modal">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Escolha um horário</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <label class="form-label">Data disponível:</label>
+        <select class="form-select mb-3">
+          <option>16/12/2025</option>
+          <option>17/12/2025</option>
+          <option>18/12/2025</option>
+        </select>
+
+        <label class="form-label">Horário:</label>
+        <select class="form-select mb-3">
+          <option>09:00</option>
+          <option>10:30</option>
+          <option>14:20</option>
+          <option>16:40</option>
+          <option>18:15</option>
+        </select>
+
+        <label class="form-label">Atendimento:</label>
+        <select class="form-select mb-3">
+          <option>Online</option>
+          <option>Presencial</option>
+        </select>
+
+      </div>
+
+      <div class="modal-footer">
+        <a href="agenda.html" class="btn btn-confirmar">Agendar</a>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<footer class="footer pt-5 pb-4">
+    <div class="container">
+
+        <div class="row gy-4 align-items-start justify-content-between">
+
+            <div class="col-md-4 text-white">
+                <p class="footer-slogan mb-0">
+                    A tecnologia que transforma <br> 
+                    o futuro da sua empresa.
+                </p>
+            </div>
+
+            <div class="col-md-3 text-white text-md-start text-center">
+                <h5 class="footer-title">Endereço</h5>
+                <p class="mb-0 footer-text">
+                    Rua Nova Esperança, 1200<br>
+                    Centro — Ribeirão Preto, SP
+                </p>
+            </div>
+
+            <div class="col-md-3 text-white text-md-start text-center">
+                <h5 class="footer-title">Contato</h5>
+                <p class="footer-text mb-1">(16) 4002-8922</p>
+                <p class="footer-text mb-0">contato@startforce.com.br</p>
+            </div>
+
+        </div>
+
+        <hr class="footer-divider mt-4">
+
+        <div class="text-center text-white mt-3 footer-copy">
+            © 2025 Start Force — Todos os Direitos Reservados
+        </div>
+
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
